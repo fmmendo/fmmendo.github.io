@@ -14,6 +14,7 @@ This is a collection of personal projects I've worked on in the past few years (
 ## Web Projects
 - [**Preference-Ranker**](https://github.com/fmmendo/preference-ranker) - A generic engine for deriving rankings from pairwise preferences, using Elo/Bradley–Terry models, confidence estimates, and hierarchical datasets. The [**Muse-Ranker**](https://github.com/fmmendo/muse-ranker) project demonstrates it by ranking the band's entire discography. See it live [here (the template)](https://www.fmendo.com/preference-ranker/) and [here (the muse dataset)](https://www.fmendo.com/muse-ranker/)
 - [**MacroTool**](https://github.com/fmmendo/macrotool) - An Angular app that creates a meal plan based on your details. Its algorithm will define a distinct macronutrient intake based on your perceived level of exertion for the days you go for a workout. [See it live here](https://www.fmendo.com/macrotool) 
+- [**HR-Zones**](https://github.com/fmmendo/hr-zones) - Heart Rate and pace zones calculator. [Live here](https://www.fmendo.com/hr-zones/)
 - [**FitMark**](https://github.com/fmmendo/fitmark) - An Angular app that benchmarks your fitness level by adding your scores to a series of fitness tests. (_in progress_)
 - [**fmendo.com**](https://www.fmendo.com) - this website. Just a simple site, built in Jekyll so I can have some virtual presence. I keep coming back to tinker with it. 
 
